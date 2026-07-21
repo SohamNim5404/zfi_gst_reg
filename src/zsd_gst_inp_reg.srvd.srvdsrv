@@ -1,0 +1,4 @@
+@EndUserText.label: 'SD for GST Input Register'
+define service ZSD_GST_INP_REG {
+  expose ZI_GST_INP_REG;
+}

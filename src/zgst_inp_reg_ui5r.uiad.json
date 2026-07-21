@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "GST Input Register"
+  },
+  "ui5AppDetails": {
+    "appId": "zgstinpreg"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_7FEDC60AE829296CC50621B5AB90118B96A85AD4_TM",
+    "semanticObject": "GSTIR",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_7FEDC60AE829296CC50621B5AB90118B96A85AD4_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "GST Input Register",
+        "icon": "sap-icon://customer-financial-fact-sheet"
+      }
+    }
+  ]
+}
